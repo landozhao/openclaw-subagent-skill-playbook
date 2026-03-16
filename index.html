@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OpenClaw 实战手册：高手用 Subagent 与 Skill 的 5 个 lesser-known 玩法</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 0; background: #0b1020; color: #e8ecf3; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 48px 24px 80px; }
+    h1,h2,h3 { line-height: 1.2; }
+    h1 { font-size: 2.2rem; margin-bottom: 0.5rem; }
+    h2 { margin-top: 2.2rem; border-top: 1px solid #24304d; padding-top: 1.4rem; }
+    p, li { line-height: 1.7; color: #d7dfef; }
+    a { color: #7cc4ff; }
+    code { background: #131b31; padding: 2px 6px; border-radius: 6px; }
+    .card { background: #11182b; border: 1px solid #24304d; border-radius: 16px; padding: 20px; margin: 18px 0; }
+    .muted { color: #99a6c4; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="muted">GitHub Pages version</p>
+    <h1>OpenClaw 实战手册：高手用 Subagent 与 Skill 的 5 个 lesser-known 玩法</h1>
+    <p>不是“会用”，而是“拿来打仗”。这份手册聚焦实战：主代理判断、subagent 并行、skill 固化流程、审批/回滚/信任验证补齐安全链路。</p>
+
+    <div class="card">
+      <h3>5 个玩法</h3>
+      <ol>
+        <li>主代理当 PM，subagent 当 Builder / Reviewer</li>
+        <li>给 skills 上 GitOps，不把技能库当一次性提示词</li>
+        <li>把“会后复盘”自动化，逼 agent 长脑子</li>
+        <li>外部系统接入不要裸连，用审批网关把读写分家</li>
+        <li>装 skill 前先做信任评分，别把 prompt injection 当盲盒</li>
+      </ol>
+    </div>
+
+    <h2>推荐阅读</h2>
+    <ul>
+      <li><a href="https://docs.openclaw.ai/tools/subagents">Sub-agents</a></li>
+      <li><a href="https://docs.openclaw.ai/tools/skills">Skills</a></li>
+      <li><a href="https://docs.openclaw.ai/tools/creating-skills">Creating Skills</a></li>
+      <li><a href="https://docs.openclaw.ai/tools/acp-agents">ACP Agents</a></li>
+      <li><a href="https://docs.openclaw.ai/start/showcase">Showcase</a></li>
+      <li><a href="README.md">阅读全文（README.md）</a></li>
+    </ul>
+
+    <h2>游戏行业可直接借的两个点</h2>
+    <div class="card">
+      <h3>1. 客户端实现 / 性能复核分离</h3>
+      <p>Builder subagent 做功能，Reviewer subagent 专看中端机帧率、贴图、热 throttling、输入适配、生命周期处理。适合手游活动页、3D 交互、Unity/Android 模块。</p>
+    </div>
+    <div class="card">
+      <h3>2. 技术美术 / 资源流水线自动检查</h3>
+      <p>用 sprite-sheet 相关知识包做 atlas / draw call / padding / 压缩规范检查，把资源组织从“靠人记”变成“靠流程查”。</p>
+    </div>
+
+    <h2>源码与引用</h2>
+    <p>官方文档：<a href="https://docs.openclaw.ai">docs.openclaw.ai</a></p>
+    <p>官方 skills 仓库：<a href="https://github.com/openclaw/skills">github.com/openclaw/skills</a></p>
+  </div>
+</body>
+</html>
